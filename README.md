@@ -1,5 +1,9 @@
 # KVMDash Frontend
-
+> [!WARNING]
+  > **KVMDash is no longer maintained.** There will be no further updates,
+  > bug fixes or security patches. The code stays available for reference
+  > under its existing license. Do not use it on production or publicly
+  > reachable systems.
 <table style="border-collapse: collapse; width: 100%;">
     <tr>
         <td style="width: 150px; padding: 10px; vertical-align: middle;">
